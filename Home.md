@@ -49,7 +49,8 @@ Code documentation is fairly heavy and robust. **Obviously, while developing, yo
     * Function comments at the top should follow this standard:
     ```javascript
    /*
-    -- NOTE: anything that developers should be aware of. Ex: still under development / odds behaviour when done in rapid succession / etc
+    -- NOTE: anything that developers should be aware of. 
+    --       Ex: still under development / odds behaviour when done in rapid succession / etc
     input: arguments for the fuction
     output: possible return types
     purpose: general idea for this function 
