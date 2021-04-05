@@ -29,3 +29,25 @@ This week, starts the restructuring and orginization of the code-base.
 - [ ] Add CLI interface
 
 ## Week 3:
+
+Gave a presentation at the end of week 2, someone recomended looking into [cypress](https://www.cypress.io/)
+
+At the moment, still looking at puppeteer. Looking into 2 things:
+1. adding new sites
+    a. xkcd for testing purposes
+    b. pixiv for first test scrape
+2. Adding CLI interface
+
+Reorganization is more or less done.
+
+**Goals:**
+
+- [X] reorganize code base
+    - [X] Starting to restucture
+    - [ ] addition: currently all js files, could try to have config files for different sites instead
+- [ ] Add new sites to the list
+    - [ ] Pixiv
+    - [X] xkcd
+- [ ] Different Download options
+- [ ] Add CLI interface
+    - [X] in progress
