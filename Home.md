@@ -40,7 +40,7 @@ https://discord.gg/WPkPFurwgq
 Documentation:
 ---
 
-Code documentation is fairly heavy and robust. **Obviously, while developing, you do not need to follow these guidlines**. Once you submit a PR however, we will ask you to detail the functions you have written so someone else can document these changes.
+Code documentation is fairly heavy and robust. **While developing, you do not need to follow these guidlines**. Once you submit a PR however, we will ask you to detail the functions you have written so someone else can document these changes.
 
 **Documentation rules:**
 
